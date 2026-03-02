@@ -6,3 +6,9 @@ This is only for learning.
 ## Part - 1
 
 Got a functioning TCP server. Not yet a HTTP server.
+
+## Part - 2
+
+Created a Functioning HTTP server in C within WSL.
+
+

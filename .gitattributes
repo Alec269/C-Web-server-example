@@ -44,6 +44,10 @@
 *.yaml   text eol=crlf
 *.json   text eol=crlf
 
+
+*.html   text eol=crlf
+
+
 # Windows batch files should have CRLF endings
 *.bat    text eol=crlf
 *.cmd    text eol=crlf
