@@ -11,4 +11,10 @@ Got a functioning TCP server. Not yet a HTTP server.
 
 Created a Functioning HTTP server in C within WSL.
 
+## Part - 3
 
+Successfully ported code to support Windows Native.
+
+### More importantly
+
+ I *barely* understood anything here
